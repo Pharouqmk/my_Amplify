@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My First Amplify Site</title>
+  <meta name="description" content="A simple static website deployed with AWS Amplify.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <span class="logo">my-first-site</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#checklist">Checklist</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>It's live.<br>Built by me, hosted on AWS.</h1>
+      <p>This page was pushed to GitHub and deployed with AWS Amplify. Edit any file, push again, and the site updates by itself.</p>
+      <button id="greetBtn" type="button">Say hello</button>
+      <p id="greeting" class="greeting" aria-live="polite"></p>
+    </section>
+
+    <section id="about" class="block">
+      <h2>About this project</h2>
+      <p>A plain HTML, CSS and JavaScript site. There is no package.json and no build step, so Amplify can host it as it is.</p>
+    </section>
+
+    <section id="checklist" class="block">
+      <h2>My deployment checklist</h2>
+      <p class="hint">Tick each step as you finish it.</p>
+      <ul class="checklist" id="checklist-list">
+        <li><label><input type="checkbox"> Create the GitHub repository</label></li>
+        <li><label><input type="checkbox"> Upload these files to the main branch</label></li>
+        <li><label><input type="checkbox"> Connect the repository in Amplify</label></li>
+        <li><label><input type="checkbox"> Deploy and open the live URL</label></li>
+      </ul>
+      <p id="progress" class="progress">0 of 4 steps done</p>
+    </section>
+
+    <section id="contact" class="block">
+      <h2>Contact</h2>
+      <p>Replace this text with your own details: <strong>your-email@example.com</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name. Hosted with AWS Amplify.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
